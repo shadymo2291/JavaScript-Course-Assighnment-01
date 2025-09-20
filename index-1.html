@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <title>JavaScript-Assignment-1</title>
+        <script>
+            // this code will not excute because the browser will not find the "h1" element
+            document.getElementById("el").style.color = "red";
+        </script>
+        <script>
+            // this code will excute because the browser will load all document first and then excute the function
+            window.onload = function () {
+            document.getElementById("el").style.color = "red";
+            };
+        </script>
+    </head>
+    <body>
+        <h1 id="el">Page Title</h1>
+    <script>
+        // this code will excute because the browser will find the "h1" element first
+        document.getElementById("el").style.color = "red";
+    </script>
+    </body>
+</html>
